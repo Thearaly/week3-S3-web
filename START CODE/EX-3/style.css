@@ -1,0 +1,18 @@
+/* TODO */
+.box{
+      display: inline-block;
+      padding: 15px 40px;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+      border: 5px solid;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 100px;
+      background-color:rgb(248, 123, 234);
+      border-color: #e7549d;
+}
+.box:hover{
+    background-color: #7a2f7a;
+    border-color: #3c053c;
+}
